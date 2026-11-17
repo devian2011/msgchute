@@ -4,7 +4,10 @@ go 1.25.10
 
 require (
 	github.com/bytedance/sonic v1.15.2
+	github.com/devian2011/msgchute/pkg/shared/provider v0.0.0-20261110211844-3daee6efc906
+	github.com/evanphx/go-hclog-slog v0.0.0-20260701154556-7265b01e75d3
 	github.com/go-telegram-bot-api/telegram-bot-api/v5 v5.5.1
+	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-plugin v1.8.0
 	github.com/stretchr/testify v1.11.1
 )
@@ -16,7 +19,6 @@ require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
-	github.com/hashicorp/go-hclog v1.6.3 // indirect
 	github.com/hashicorp/yamux v0.1.2 // indirect
 	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
